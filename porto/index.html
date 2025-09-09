@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "VxMJjL2jlinSG-z3g",
+      });
+   })();
+</script>
+<script src = "script.js"></script>
+
+ 
+</head>
+
+<body class="bg-slate-900">
+    <!-- Header -->
+  <header class="bg-slate-900 shadow border-b border-gray-300 fixed w-full top-0 left-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- Logo / Brand -->
+      <h1 class="text-2xl font-bold text-white">Tsm.co</h1>
+
+      <!-- Navigasi -->
+      <nav class="hidden md:flex space-x-8 text-white font-medium">
+        <a href="#home" class="hover:text-white transition">Beranda</a>
+        <a href="#about" class="hover:text-white transition">About Me</a>
+        <a href="#projects" class="hover:text-white transition">Portofolio</a>
+        <a href="#contact" class="hover:text-white transition">Kontak</a>
+      </nav>
+
+      <!-- Tombol menu mobile -->
+      <button id="menu-btn" class="md:hidden text-slate-700 focus:outline-none">
+        ☰
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+      <nav class="flex flex-col space-y-4 py-4 px-6 text-slate-700 font-medium">
+        <a href="#home" class="hover:text-blue-500 transition">Beranda</a>
+        <a href="#about" class="hover:text-blue-500 transition">About Me</a>
+        <a href="#projects" class="hover:text-blue-500 transition">Portofolio</a>
+        <a href="#contact" class="hover:text-blue-500 transition">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+
+  <!-- page awal -->
+        <section id="home" class="py-20 lg:py-36 bg-[#0F172A]">
+        <div class="container mx-auto px-6">
+          <div class="flex flex-col items-center text-center">
+
+            <!-- Foto di tengah -->
+            <img src="pp.jpg" 
+                alt="Foto Profil"
+                class="w-48 h-48 sm:w-64 sm:h-64 object-cover rounded-full shadow-lg mb-6">
+
+            <!-- Nama & Teks di bawah foto -->
+            <h1 class="text-lg font-semibold text-white mb-2">
+                  Haloo saya
+                  <span class="block font-extrabold text-white text-4xl sm:text-5xl leading-tight">
+                    Aksama Putra
+                  </span> 🙌, senang bertemu
+                </h1>
+
+                <h2 class="font-medium text-slate-300 text-base sm:text-lg mb-3">
+                  Mahasiswa Ilmu Komputer || Universitas Pendidikan Ganesha
+                </h2>
+
+                <p class="font-normal text-slate-400 mb-5 leading-relaxed max-w-md">
+                  Ini adalah web portofolio saya.
+                </p>
+
+                <a href="#projects"
+                  class="inline-block bg-blue-500 text-white text-sm px-6 py-2.5 rounded-xl shadow-md hover:bg-blue-600 hover:shadow-lg transition transform hover:-translate-y-0.5">
+                  🚀 Lihat Projek
+                </a>
+
+
+          </div>
+        </div>
+<!-- End page -->
+
+<!--abaout page-->
+   <section id="about" class="min-h-screen flex items-center bg-slate-900 text-black">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      
+      <!-- Foto -->
+      <div class="flex justify-center">
+        <img src="pp3.jpg" alt="Foto Saya" 
+             class="w-80 h-96 object-cover rounded-lg shadow-lg">
+      </div>
+      
+      <!-- Teks -->
+      <div>
+        <h4 class="text-red-500 font-semibold mb-2">About Me</h4>
+        <h2 class="text-4xl font-bold mb-4 text-white">Siapa Saya?</h2>
+        <p class="text-white text-justify leading-relaxed mb-6">
+          Nama saya I Putu Aksama Putra, biasa dipanggil Aksama, Tusame, atau Same. Saat ini saya adalah mahasiswa Program Studi Ilmu Komputer, 
+          Jurusan Teknik Informatika.Saya memiliki minat pada bidang pengembangan aplikasi mobile dan teknologi web. Di luar kegiatan akademik,
+           saya gemar mendaki gunung, dan sudah pernah mendaki beberapa gunung di Bali.
+          Dalam hal pemrograman, saya mulai mempelajari beberapa bahasa seperti JavaScript,C dan lain lainya,  meskipun masih pada tahap dasar. 
+          Bahasa-bahasa ini saya gunakan untuk berlatih dalam tugas kuliah maupun proyek kecil yang sedang saya kembangkan. 
+        </p>
+
+        <!-- Skill Box -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-6">
+          <div class="bg-orange-500 py-2 px-4 rounded-lg text-center">HTML</div>
+          <div class="bg-blue-800 py-2 px-4 rounded-lg text-center">CSS</div>
+          <div class="bg-yellow-300 py-2 px-4 rounded-lg text-center">JavaScript</div>
+          <div class="bg-blue-500 py-2 px-4 rounded-lg text-center">Tailwind</div>
+          <div class="bg-blue-500 py-2 px-4 rounded-lg text-center text-white">C/C++</div>
+          <div class="bg-red-400 py-2 px-4 rounded-lg text-center text-white">Figma</div>
+        
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+    
+<!--abaout end-->
+
+<!--porto-->
+  <section id="projects" class="min-h-screen flex items-center bg-slate-900 py-16">
+  <div class="container mx-auto px-6 text-center">
+    <!-- Judul -->
+    <h2 class="text-4xl font-bold text-white mb-4">Portofolio</h2>
+    <p class="text-slate-400 max-w-2xl mx-auto mb-12 leading-relaxed">
+      Berikut adalah beberapa projek sederhana yang pernah saya kerjakan. 
+      Projek ini mencakup aplikasi web, sistem aplikasi, hingga desain UI/UX.
+    </p>
+
+    <!-- Grid Projek -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Projek 1 -->
+      <div class="bg-slate-800 shadow-lg rounded-xl overflow-hidden border border-slate-700 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <img src="catrah.png" alt="Projek 1"
+             class="w-full h-40 object-cover">
+        <div class="p-6 text-left">
+          <h3 class="font-semibold text-xl text-white">My Catrah</h3>
+          <p class="text-slate-300 mt-2 text-justify text-sm leading-relaxed">
+            Catrah atau Catatan Transaksi Harian, merupakan web yang dapat mencatat transaksi sehari-hari, 
+            dimana user bisa memasukan nominal belanja, tanggal, serta foto barang/struk. 
+            Web ini saya buat untuk memenuhi tugas mata kuliah Praktikum Basis Data.
+          </p>
+        </div>
+      </div>
+
+      <!-- Projek 2 -->
+      <div class="bg-slate-800 shadow-lg rounded-xl overflow-hidden border border-slate-700 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <img src="loginbg.png" alt="Projek 2"
+             class="w-full h-40 object-cover">
+        <div class="p-6 text-left">
+          <h3 class="font-semibold text-xl text-white">Sistem Rental</h3>
+          <p class="text-slate-300 mt-2 text-justify text-sm leading-relaxed">
+            Sistem rental ini bertujuan untuk memudahkan pengelolaan usaha rental, 
+            dimana bisa mengelola stok mobil, memantau tanggal sewa dan pengembalian. 
+            Sistem ini dibuat untuk memenuhi tugas mata kuliah Pemrograman Berorientasi Objek.
+          </p>
+        </div>
+      </div>
+
+      <!-- Projek 3 -->
+      <div class="bg-slate-800 shadow-lg rounded-xl overflow-hidden border border-slate-700 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+        <img src="porto3.png" alt="Projek 3"
+             class="w-full h-40 object-cover">
+        <div class="p-6 text-left">
+          <h3 class="font-semibold text-xl text-white">UI/UX Sistem Bengkel</h3>
+          <p class="text-slate-300 mt-2 text-justify text-sm leading-relaxed">
+            Sistem bengkel Dexar Motor, digunakan oleh user dan admin untuk melihat marketplace 
+            serta pengelolaan barang. Desain UI/UX ini dirancang untuk mempermudah 
+            pengguna dan admin dalam aktivitas mereka.
+          </p>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+<!--end porto-->
+
+<!--kontak-->
+<section id="contact" class="min-h-screen flex items-center bg-slate-900 py-16">
+  <div class="container mx-auto px-6">
+    <h2 class="text-4xl font-bold text-white mb-10 text-center">Kontak</h2>
+
+    <div class="grid md:grid-cols-2 gap-12">
+      <!-- Form Kontak -->
+      <form id="contact-form" class="space-y-4 bg-slate-800 p-6 rounded-lg shadow-lg">
+        <input type="text" name="nama" placeholder="Nama" required
+          class="w-full px-4 py-2 rounded bg-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <input type="email" name="email" placeholder="Email" required
+          class="w-full px-4 py-2 rounded bg-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <textarea name="pesan" placeholder="Pesan" required rows="4"
+          class="w-full px-4 py-2 rounded bg-slate-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        <button type="submit"
+          class="w-full bg-blue-500 text-white py-2 rounded-lg shadow hover:bg-blue-600 transition">
+          Kirim
+        </button>
+      </form>
+
+      <!-- Media Sosial -->
+      <div class="flex flex-col items-center justify-center space-y-6">
+        <p class="text-slate-300 text-lg">Temukan saya di media sosial:</p>
+        <div class="flex space-x-6">
+          <!-- IG -->
+          <a href="https://www.instagram.com/s4me_ptr?igsh=dHpuZjU3em9weTJl" target="_blank" 
+             class="text-pink-500 hover:scale-110 transition text-4xl">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <!-- FB -->
+          <a href="https://facebook.com/username" target="_blank" 
+             class="text-blue-500 hover:scale-110 transition text-4xl">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/username" target="_blank" 
+             class="text-white hover:scale-110 transition text-4xl">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tambahkan FontAwesome untuk ikon -->
+<script src="https://kit.fontawesome.com/YOUR_KIT_ID.js" crossorigin="anonymous"></script>
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+
+  <!--end kontak-->
+
+</body>
+</html>
